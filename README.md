@@ -101,19 +101,15 @@ To balance design and performance:
 
 Original website with minimal styling and limited mobile optimization.
 
-![Before - Login](docs/screenshots/before-login.png)
-![Before - Logout](docs/screenshots/before-logout.png)
-![Before - Workshop List](docs/screenshots/before-workshop-list.png)
-![Before - Dashboard](docs/screenshots/before-dashboard.png)
+<img width="1919" height="384" alt="Screenshot 2025-09-15 223507" src="https://github.com/user-attachments/assets/bb55a202-5263-4ec1-9b6c-353316814dcb" />
+
 
 #### After
 
 Enhanced website with improved typography, responsive layout, and accessible navigation.
 
-![After - Login](docs/screenshots/after-login.png)
-![After - Logout](docs/screenshots/after-logout.png)
-![After - Workshop List](docs/screenshots/after-workshop-list.png)
-![After - Dashboard](docs/screenshots/after-dashboard.png)
+<img width="1892" height="914" alt="Screenshot 2025-09-15 191942" src="https://github.com/user-attachments/assets/380d2416-d178-4f6b-bab9-99d1cdbf6f11" />
+<img width="1898" height="913" alt="Screenshot 2025-09-15 224817" src="https://github.com/user-attachments/assets/cd26d1b6-8e2b-47cf-86e9-f77920e7cb0a" />
 
 ---
 
