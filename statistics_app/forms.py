@@ -8,29 +8,30 @@ from workshop_app.models import states, WorkshopType
 class FilterForm(forms.Form):
     from_date = forms.DateField(
         widget=forms.DateInput(
-            attrs={'type': 'date', 'class': 'form-control'}
+            attrs={'type': 'date', 'class': 'form-control', 'style': 'color: #333; background: white;'}
         )
     )
     to_date = forms.DateField(
         widget=forms.DateInput(
-            attrs={'type': 'date', 'class': 'form-control'}
+            attrs={'type': 'date', 'class': 'form-control', 'style': 'color: #333; background: white;'}
         )
     )
     workshop_type = forms.ModelChoiceField(
         queryset=WorkshopType.objects.all(), required=False,
-        widget=forms.Select(attrs={'class': 'form-control'})
+        widget=forms.Select(attrs={'class': 'form-control', 'style': 'color: #333; background: white;'})
     )
     state = forms.ChoiceField(
         choices=states, required=False,
-        widget=forms.Select(attrs={'class': 'form-control'})
+        widget=forms.Select(attrs={'class': 'form-control', 'style': 'color: #333; background: white;'})
     )
     show_workshops = forms.BooleanField(
         help_text="Show my workshops only", required=False,
+        widget=forms.CheckboxInput(attrs={'class': 'form-check-input'})
     )
     sort = forms.ChoiceField(
         choices=(("date", "Oldest"), ("-date", "Latest")),
         help_text="Sort by",
-        widget=forms.Select(attrs={'class': 'form-control'})
+        widget=forms.Select(attrs={'class': 'form-control', 'style': 'color: #333; background: white;'})
     )
     def __init__(self, *args, **kwargs):
         start = kwargs.pop("start") if "start" in kwargs else None

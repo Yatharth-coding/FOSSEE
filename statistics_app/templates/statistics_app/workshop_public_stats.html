@@ -5,13 +5,13 @@
 {% block content %}
 <div class="container-fluid">
     <div class="row">
-        <div class="col-md-3">
+        <div class="col-12 col-lg-3 mb-4 mb-lg-0">
             <form method="GET">
-                <div class="card">
+                <div class="card fade-in-left statistics-filters">
                     <div class="card-header">
                         <div class="row">
                             <div class="col-md-8">
-                                <h3><u>Filters</u></h3>
+                                <h3 class="text-dark fw-bold"><u>Filters</u></h3>
                             </div>
                             <div class="col-md-4">
                                 <a href="{% url 'statistics_app:public' %}" class="btn btn-outline-info">
@@ -21,13 +21,35 @@
                         </div>
                     </div>
                     <div class="card-body">
-                        <div>From date: {{form.from_date}}</div>
-                        <div>To date: {{form.to_date}}</div>
-                        <div>Workshop: {{form.workshop_type}}</div>
-                        <div>State: {{form.state}}</div>
-                        <div>{{form.sort.help_text}}: {{form.sort}}</div>
+                        <div class="mb-3">
+                            <label class="form-label text-dark fw-semibold">From Date:</label>
+                            {{form.from_date}}
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-dark fw-semibold">To Date:</label>
+                            {{form.to_date}}
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-dark fw-semibold">Workshop Type:</label>
+                            {{form.workshop_type}}
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-dark fw-semibold">State:</label>
+                            {{form.state}}
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-dark fw-semibold">{{form.sort.help_text}}:</label>
+                            {{form.sort}}
+                        </div>
                         {% if request.user.is_authenticated %}
-                        <div>{{form.show_workshops.help_text}}: {{form.show_workshops}}</div>
+                        <div class="mb-3">
+                            <div class="form-check">
+                                {{form.show_workshops}}
+                                <label class="form-check-label text-dark fw-semibold" for="{{ form.show_workshops.id_for_label }}">
+                                    {{form.show_workshops.help_text}}
+                                </label>
+                            </div>
+                        </div>
                         {% endif %}
                         <br>
                         <div class="row justify-content-center">
@@ -46,8 +68,8 @@
                 </div>
             </form>
         </div>
-        <div class="col">
-            <div class="row">
+        <div class="col-12 col-lg-9">
+            <div class="row fade-in-right">
                 <div class="col-md-6">
                     {% include "statistics_app/paginator.html" %}
                 </div>
