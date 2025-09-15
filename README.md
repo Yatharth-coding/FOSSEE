@@ -123,4 +123,3 @@ Enhanced website with improved typography, responsive layout, and accessible nav
 
 ---
 
-Place your screenshots in `docs/screenshots/` with the filenames used above. Git LFS is not required—keep images under ~2–3 MB each.
