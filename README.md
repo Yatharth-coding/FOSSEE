@@ -101,14 +101,24 @@ To balance design and performance:
 
 Original website with minimal styling and limited mobile optimization.
 
-<img width="1919" height="384" alt="Screenshot 2025-09-15 223507" src="https://github.com/user-attachments/assets/bb55a202-5263-4ec1-9b6c-353316814dcb" />
+<img width="1919" height="508" alt="Screenshot 2025-09-15 223516" src="https://github.com/user-attachments/assets/6064d252-39c6-4b68-b71a-e6e08877b1a9" />
+<img width="1919" height="645" alt="Screenshot 2025-09-15 223523" src="https://github.com/user-attachments/assets/0c88f7ae-4161-4c39-bd46-7d7cc48cb4b8" />
+<img width="1918" height="902" alt="Screenshot 2025-09-15 223530" src="https://github.com/user-attachments/assets/5b63f67b-4433-4c1b-96ac-d9f950275609" />
+<img width="1890" height="886" alt="Screenshot 2025-09-15 223541" src="https://github.com/user-attachments/assets/66fc9a76-e175-4db0-be93-4a7ae69db757" />
+<img width="1919" height="384" alt="Screenshot 2025-09-15 223507" src="https://github.com/user-attachments/assets/3662d595-82c9-45b3-8726-70df426bb61d" />
+
 
 
 #### After
 
 Enhanced website with improved typography, responsive layout, and accessible navigation.
 
-<img width="1892" height="914" alt="Screenshot 2025-09-15 191942" src="https://github.com/user-attachments/assets/380d2416-d178-4f6b-bab9-99d1cdbf6f11" />
+<img width="1919" height="915" alt="Screenshot 2025-09-15 191910" src="https://github.com/user-attachments/assets/0699861f-a702-4e26-a7a7-13a40975957f" />
+<img width="1919" height="813" alt="Screenshot 2025-09-15 191919" src="https://github.com/user-attachments/assets/2d691502-2a96-4cca-bf8d-31d16a726561" />
+<img width="1918" height="895" alt="Screenshot 2025-09-15 191932" src="https://github.com/user-attachments/assets/f036cf06-b091-489b-80eb-7413b390352e" />
+<img width="1892" height="914" alt="Screenshot 2025-09-15 191942" src="https://github.com/user-attachments/assets/e1dea828-36e3-4a34-9d68-0a1e7f0a0bd7" />
+<img width="1919" height="913" alt="Screenshot 2025-09-15 191842" src="https://github.com/user-attachments/assets/30a625a0-12d8-41c7-89a6-25f2a602c375" />
+
 <img width="1898" height="913" alt="Screenshot 2025-09-15 224817" src="https://github.com/user-attachments/assets/cd26d1b6-8e2b-47cf-86e9-f77920e7cb0a" />
 
 ---
